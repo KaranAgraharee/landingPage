@@ -88,7 +88,7 @@ export function Hero() {
           variants={itemVariants}
           className="text-hero-accent text-sm font-medium tracking-wide uppercase mb-6"
         >
-          Enterprise-Grade SaaS Solution
+          Autobotwa Assessment Landing
         </motion.p>
 
         {/* Main heading */}
